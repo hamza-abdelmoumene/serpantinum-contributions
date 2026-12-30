@@ -1,0 +1,74 @@
+# Serpantinum Contributions
+
+Plugins and themes for [Serpantinum](https://github.com/ilyamiro/serpantinum), the desktop shell by [ilyamiro](https://github.com/ilyamiro).
+
+**[Plugins](#plugins)** | **[Themes](#themes)** | **[Installing a theme](#installing-a-theme)** | **[Credits](#credits)**
+
+## Plugins
+
+Each plugin has its own repository.
+
+| Plugin | Description | Status |
+| --- | --- | --- |
+| [Dynamic Island Drop](https://github.com/hamza-abdelmoumene/serpantinum-dynamic-island-drop) | [MrQuster's Dynamic Island](https://github.com/MrQuster/serpantinum-dynamic-island), hidden until you rest the pointer on the top middle of the screen | Available |
+| Departures | Your day as a split-flap station board. Your plans are the trains, and the song that plays arrives when it ends | Coming soon |
+| Time Capsule | Letters to your future self, sealed on the desktop until their day comes | Coming soon |
+
+[![Dynamic Island Drop, opened from the top edge of the screen](https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-dynamic-island-drop/main/preview.png)](https://github.com/hamza-abdelmoumene/serpantinum-dynamic-island-drop)
+
+## Themes
+
+| Theme | Style | Needs | |
+| --- | --- | --- | --- |
+| [Last Departure](#last-departure) | Dark, film noir | Departures (coming soon) | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Last-Departure.serp.zip) |
+| [Casbah Noon](#casbah-noon) | Light, Mediterranean | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Casbah-Noon.serp.zip) |
+| [Safelight](#safelight) | Dark, red | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Safelight.serp.zip) |
+| [Harmonia](#harmonia) | Dark, gold and navy | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Harmonia.serp.zip) |
+| [Blue Herbarium](#blue-herbarium) | Dark, blue | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Blue-Herbarium.serp.zip) |
+
+### Last Departure
+
+Chicago Union Station, 1943. Your day hangs on a split-flap board, and the clock stands behind two officers. The board is the Departures plugin, so it stays away until that plugin is released.
+
+![Last Departure](presets/previews/last-departure.jpg)
+
+### Casbah Noon
+
+A courtyard above Algiers in the noon sun, with the clock behind the minaret and the gauges on painted plates.
+
+![Casbah Noon](presets/previews/casbah-noon.jpg)
+
+### Safelight
+
+A photographer's darkroom. The clock and the calendar are prints hung up to dry, and the player is the radio.
+
+![Safelight](presets/previews/safelight.jpg)
+
+### Harmonia
+
+A 1660 star atlas in gold leaf. The clock is the sun, and CPU, memory, heat and battery are planets.
+
+![Harmonia](presets/previews/harmonia.jpg)
+
+### Blue Herbarium
+
+Ferns printed by sunlight, after the cyanotypes of Anna Atkins.
+
+![Blue Herbarium](presets/previews/blue-herbarium.jpg)
+
+## Installing a theme
+
+1. Download the `.serp.zip` file of the theme.
+2. Open it. Serpantinum shows a preview and asks before it installs anything.
+
+If nothing opens, install it from a terminal:
+
+```sh
+serpantinum ipc call presets installFile /full/path/to/theme.serp.zip
+```
+
+The themes were tested on Serpantinum 2.8.3.
+
+## Credits
+
+Serpantinum is by [ilyamiro](https://github.com/ilyamiro), and the original Dynamic Island is by [MrQuster](https://github.com/MrQuster). The sources and licenses of all pictures and fonts are in [presets/README.md](presets/README.md).
