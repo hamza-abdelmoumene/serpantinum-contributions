@@ -11,16 +11,32 @@ Each plugin has its own repository.
 | Plugin | Description | Status |
 | --- | --- | --- |
 | [Dynamic Island Drop](https://github.com/hamza-abdelmoumene/serpantinum-dynamic-island-drop) | [MrQuster's Dynamic Island](https://github.com/MrQuster/serpantinum-dynamic-island), hidden until you rest the pointer on the top middle of the screen | Available |
-| Departures | Your day as a split-flap station board. Your plans are the trains, and the song that plays arrives when it ends | Coming soon |
-| Time Capsule | Letters to your future self, sealed on the desktop until their day comes | Coming soon |
+| [Departures](https://github.com/hamza-abdelmoumene/serpantinum-departures) | Your day as a split-flap station board. Your plans are the trains, and the song that plays arrives when it ends. Can show your Google Calendar | Available |
+| [Time Capsule](https://github.com/hamza-abdelmoumene/serpantinum-time-capsule) | Letters to your future self, sealed on the desktop until their day comes | Available |
+
+Install one from a terminal, for example:
+
+```sh
+serpantinum plugin install Hamza-Abdelmoumene/serpantinum-departures
+```
+
+### Dynamic Island Drop
 
 [![Dynamic Island Drop, opened from the top edge of the screen](https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-dynamic-island-drop/main/preview.png)](https://github.com/hamza-abdelmoumene/serpantinum-dynamic-island-drop)
+
+### Departures
+
+[![A split-flap board with the plans of the day](https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-departures/main/preview.png)](https://github.com/hamza-abdelmoumene/serpantinum-departures)
+
+### Time Capsule
+
+[![A sealed letter, a letter that has arrived, and the letter inside](https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-time-capsule/main/preview.png)](https://github.com/hamza-abdelmoumene/serpantinum-time-capsule)
 
 ## Themes
 
 | Theme | Style | Needs | |
 | --- | --- | --- | --- |
-| [Last Departure](#last-departure) | Dark, film noir | Departures (coming soon) | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Last-Departure.serp.zip) |
+| [Last Departure](#last-departure) | Dark, film noir | [Departures](https://github.com/hamza-abdelmoumene/serpantinum-departures) | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Last-Departure.serp.zip) |
 | [Casbah Noon](#casbah-noon) | Light, Mediterranean | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Casbah-Noon.serp.zip) |
 | [Safelight](#safelight) | Dark, red | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Safelight.serp.zip) |
 | [Harmonia](#harmonia) | Dark, gold and navy | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Harmonia.serp.zip) |
@@ -28,7 +44,7 @@ Each plugin has its own repository.
 
 ### Last Departure
 
-Chicago Union Station, 1943. Your day hangs on a split-flap board, and the clock stands behind two officers. The board is the Departures plugin, so it stays away until that plugin is released.
+Chicago Union Station, 1943. Your day hangs on a split-flap board, and the clock stands behind two officers. The board is the [Departures](https://github.com/hamza-abdelmoumene/serpantinum-departures) plugin: install it before the theme.
 
 ![Last Departure](presets/previews/last-departure.jpg)
 
