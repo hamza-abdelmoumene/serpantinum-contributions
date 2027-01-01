@@ -34,13 +34,48 @@ serpantinum plugin install Hamza-Abdelmoumene/serpantinum-departures
 
 ## Themes
 
-| Theme | Style | Needs | |
-| --- | --- | --- | --- |
-| [Last Departure](#last-departure) | Dark, film noir | [Departures](https://github.com/hamza-abdelmoumene/serpantinum-departures) | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Last-Departure.serp.zip) |
-| [Casbah Noon](#casbah-noon) | Light, Mediterranean | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Casbah-Noon.serp.zip) |
-| [Safelight](#safelight) | Dark, red | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Safelight.serp.zip) |
-| [Harmonia](#harmonia) | Dark, gold and navy | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Harmonia.serp.zip) |
-| [Blue Herbarium](#blue-herbarium) | Dark, blue | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Blue-Herbarium.serp.zip) |
+| Theme | Style | Live wallpaper | Needs | |
+| --- | --- | --- | --- | --- |
+| [Kintsugi](#kintsugi) | Dark, black and gold | Yes | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Kintsugi.serp.zip) |
+| [Pale Horse](#pale-horse) | Dark, black and white | Yes | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Pale-Horse.serp.zip) |
+| [Empyrean](#empyrean) | Dark, ivory | Yes | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Empyrean.serp.zip) |
+| [Gashadokuro](#gashadokuro) | Dark, red and bone | Yes | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Gashadokuro.serp.zip) |
+| [Enigma](#enigma) | Dark, deep sea | Yes | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Enigma.serp.zip) |
+| [Last Departure](#last-departure) | Dark, film noir | - | [Departures](https://github.com/hamza-abdelmoumene/serpantinum-departures) | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Last-Departure.serp.zip) |
+| [Casbah Noon](#casbah-noon) | Light, Mediterranean | - | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Casbah-Noon.serp.zip) |
+| [Safelight](#safelight) | Dark, red | - | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Safelight.serp.zip) |
+| [Harmonia](#harmonia) | Dark, gold and navy | - | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Harmonia.serp.zip) |
+| [Blue Herbarium](#blue-herbarium) | Dark, blue | - | - | [Download](https://github.com/hamza-abdelmoumene/serpantinum-contributions/raw/main/presets/Blue-Herbarium.serp.zip) |
+
+### Kintsugi
+
+A marble bust, broken and mended with gold. Light runs through the cracks, and the clock stands behind the head.
+
+[![Kintsugi](presets/previews/kintsugi.webp)](presets/previews/kintsugi.jpg)
+
+### Pale Horse
+
+*Death on the Pale Horse*, engraved after Gustave Doré in 1865. The clouds drift, the mane moves, and now and then there is lightning far away.
+
+[![Pale Horse](presets/previews/pale-horse.webp)](presets/previews/pale-horse.jpg)
+
+### Empyrean
+
+Dante and Beatrice in front of the highest heaven, after Gustave Doré. The angels turn around the light, each ring at its own pace, and the clock is the dark disc in the middle. On the lock screen your picture takes its place.
+
+[![Empyrean](presets/previews/empyrean.webp)](presets/previews/empyrean.jpg)
+
+### Gashadokuro
+
+The giant skeleton of Utagawa Kuniyoshi, from the 1840s. It breathes, its jaw moves, and something burns in its eyes.
+
+[![Gashadokuro](presets/previews/gashadokuro.webp)](presets/previews/gashadokuro.jpg)
+
+### Enigma
+
+A jellyfish 3,700 metres down in the Mariana Trench, filmed in 2016 by the robot of NOAA Ocean Exploration.
+
+[![Enigma](presets/previews/enigma.webp)](presets/previews/enigma.jpg)
 
 ### Last Departure
 
@@ -83,7 +118,7 @@ If nothing opens, install it from a terminal:
 serpantinum ipc call presets installFile /full/path/to/theme.serp.zip
 ```
 
-The themes were tested on Serpantinum 2.8.3.
+Kintsugi, Pale Horse, Empyrean, Gashadokuro and Enigma were tested on Serpantinum 2.8.4, the others on 2.8.3. The dock shows your own apps, and the player your own music.
 
 ## Credits
 
