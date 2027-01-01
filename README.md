@@ -10,9 +10,16 @@ Each plugin has its own repository.
 
 | Plugin | Description | Status |
 | --- | --- | --- |
+| [Receipt](https://github.com/hamza-abdelmoumene/serpantinum-receipt) | A shop receipt of your day: the hours each app took, the songs you played, and the change you have left. Tear it off and keep it | New |
+| [Window Light](https://github.com/hamza-abdelmoumene/serpantinum-window-light) | The sun of your own sky falls through a window onto your desktop, and the moon at night | New |
+| [Darkroom](https://github.com/hamza-abdelmoumene/serpantinum-darkroom) | New screenshots develop in red light and hang on a line to dry | New |
+| [Matchbox](https://github.com/hamza-abdelmoumene/serpantinum-matchbox) | A focus timer you light. The burnt matches in the box are your day | New |
+| [Curve EQ](https://github.com/hamza-abdelmoumene/serpantinum-curve-eq) | Draw the sound: a curve over the equalizer of Serpantinum, with the live spectrum, a preamp and effects | New |
 | [Dynamic Island Drop](https://github.com/hamza-abdelmoumene/serpantinum-dynamic-island-drop) | [MrQuster's Dynamic Island](https://github.com/MrQuster/serpantinum-dynamic-island), hidden until you rest the pointer on the top middle of the screen | Available |
 | [Departures](https://github.com/hamza-abdelmoumene/serpantinum-departures) | Your day as a split-flap station board. Your plans are the trains, and the song that plays arrives when it ends. Can show your Google Calendar | Available |
 | [Time Capsule](https://github.com/hamza-abdelmoumene/serpantinum-time-capsule) | Letters to your future self, sealed on the desktop until their day comes | Available |
+
+**Available** is in the marketplace of Serpantinum. **New** is not there yet, and can be installed from here.
 
 Install one from a terminal, for example:
 
@@ -20,13 +27,33 @@ Install one from a terminal, for example:
 serpantinum plugin install Hamza-Abdelmoumene/serpantinum-departures
 ```
 
+### Receipt
+
+[![A receipt comes out of a till, with the hours of each app, the songs and the total of the day](https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-receipt/main/preview.png)](https://github.com/hamza-abdelmoumene/serpantinum-receipt)
+
+### Window Light
+
+[![Sunlight falls through a window onto a wall, and onto the widget with the time of the sunset](https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-window-light/main/preview.png)](https://github.com/hamza-abdelmoumene/serpantinum-window-light)
+
+### Darkroom
+
+[![Photos of screenshots hang on a line in the red light of a darkroom](https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-darkroom/main/preview.png)](https://github.com/hamza-abdelmoumene/serpantinum-darkroom)
+
+### Matchbox
+
+[![A burning match above a box of matches, some of them burnt](https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-matchbox/main/preview.png)](https://github.com/hamza-abdelmoumene/serpantinum-matchbox)
+
+### Curve EQ
+
+[![A curve of glass beads runs through the columns of a spectrum, next to the tab in the music popup](https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-curve-eq/main/preview.png)](https://github.com/hamza-abdelmoumene/serpantinum-curve-eq)
+
 ### Dynamic Island Drop
 
 [![Dynamic Island Drop, opened from the top edge of the screen](https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-dynamic-island-drop/main/preview.png)](https://github.com/hamza-abdelmoumene/serpantinum-dynamic-island-drop)
 
 ### Departures
 
-[![A split-flap board with the plans of the day](https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-departures/main/preview.png)](https://github.com/hamza-abdelmoumene/serpantinum-departures)
+[![DEPARTURES on a split-flap board, above the board of the plugin with the plans of the day](https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-departures/main/preview.png)](https://github.com/hamza-abdelmoumene/serpantinum-departures)
 
 ### Time Capsule
 
