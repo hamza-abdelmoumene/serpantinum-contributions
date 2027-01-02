@@ -10,11 +10,11 @@ Each plugin has its own repository.
 
 | Plugin | Description | Status |
 | --- | --- | --- |
-| [Receipt](https://github.com/hamza-abdelmoumene/serpantinum-receipt) | A shop receipt of your day: the hours each app took, the songs you played, and the change you have left. Tear it off and keep it | New |
-| [Window Light](https://github.com/hamza-abdelmoumene/serpantinum-window-light) | The sun of your own sky falls through a window onto your desktop, and the moon at night | New |
-| [Darkroom](https://github.com/hamza-abdelmoumene/serpantinum-darkroom) | New screenshots develop in red light and hang on a line to dry | New |
+| [Receipt](https://github.com/hamza-abdelmoumene/serpantinum-receipt) | A shop receipt of your day: the hours each app took, the songs you played, and the change you have left. Tear it off and keep it | Available |
+| [Window Light](https://github.com/hamza-abdelmoumene/serpantinum-window-light) | The sun of your own sky falls through a window onto your desktop, and the moon at night | Available |
+| [Darkroom](https://github.com/hamza-abdelmoumene/serpantinum-darkroom) | New screenshots develop in red light and hang on a line to dry | Available |
 | [Matchbox](https://github.com/hamza-abdelmoumene/serpantinum-matchbox) | A focus timer you light. The burnt matches in the box are your day | New |
-| [Curve EQ](https://github.com/hamza-abdelmoumene/serpantinum-curve-eq) | Draw the sound: a curve over the equalizer of Serpantinum, with the live spectrum, a preamp and effects | New |
+| [Curve EQ](https://github.com/hamza-abdelmoumene/serpantinum-curve-eq) | Draw the sound: a curve over the equalizer of Serpantinum, with the live spectrum, a preamp and effects | Available |
 | [Dynamic Island Drop](https://github.com/hamza-abdelmoumene/serpantinum-dynamic-island-drop) | [MrQuster's Dynamic Island](https://github.com/MrQuster/serpantinum-dynamic-island), hidden until you rest the pointer on the top middle of the screen | Available |
 | [Departures](https://github.com/hamza-abdelmoumene/serpantinum-departures) | Your day as a split-flap station board. Your plans are the trains, and the song that plays arrives when it ends. Can show your Google Calendar | Available |
 | [Time Capsule](https://github.com/hamza-abdelmoumene/serpantinum-time-capsule) | Letters to your future self, sealed on the desktop until their day comes | Available |
